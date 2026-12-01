@@ -1,0 +1,29 @@
+# Virtual machines
+*.vdi
+*.vmdk
+*.vbox
+*.ova
+*.ovf
+*.iso
+
+# Generated databases
+*.db
+
+# Security
+*.key
+*.pem
+*.crt
+.env
+sasl_passwd*
+shadow
+
+# Mail storage and logs
+Maildir/
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
